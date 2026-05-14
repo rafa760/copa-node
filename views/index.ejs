@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa do Mundo 2026</title>
+
+    <style>
+        
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#3c6b36;
+            color:#222;
+        }
+
+        /* TOPO */
+
+        .topo{
+            height:350px;
+
+            background-image:
+            linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+            url('/topo.jpg');
+
+            background-size:cover;
+            background-position:center;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            text-align:center;
+        }
+
+        .topo h1{
+            color:white;
+            font-size:70px;
+            font-weight:bold;
+            text-shadow:2px 2px 10px rgba(0,0,0,0.6);
+        }
+
+        /* CONTEÚDO */
+
+        .container{
+            width:85%;
+            margin:auto;
+            padding:50px 0;
+        }
+
+        .card{
+            background:white;
+            border-radius:20px;
+            padding:35px;
+            margin-bottom:35px;
+
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .titulo-card{
+            color:#304d9c;
+            font-size:35px;
+            margin-bottom:25px;
+            font-weight:bold;
+        }
+
+        /* SOBRE O EVENTO */
+
+        .evento{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:40px;
+            flex-wrap:wrap;
+        }
+
+        .texto-evento{
+            flex:1;
+            min-width:280px;
+        }
+
+        .texto-evento p{
+            font-size:22px;
+            line-height:1.6;
+        }
+
+        .imagem-taca{
+            flex:1;
+            text-align:center;
+        }
+
+        .imagem-taca img{
+            width:260px;
+            max-width:100%;
+        }
+
+        /* INFORMAÇÕES */
+
+        .informacoes{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:25px;
+        }
+
+        .info-box{
+            background:#f4f4f4;
+            padding:25px;
+            border-radius:15px;
+        }
+
+        .info-box h3{
+            color:#304d9c;
+            margin-bottom:15px;
+            font-size:28px;
+        }
+
+        .info-box p,
+        .info-box li{
+            font-size:21px;
+            line-height:1.6;
+        }
+
+        .info-box ul{
+            padding-left:20px;
+        }
+
+        /* TABELA */
+
+        .tabela{
+            text-align:center;
+        }
+
+        .tabela img{
+            width:100%;
+            border-radius:15px;
+        }
+
+        /* BOTÃO */
+
+        .botao-area{
+            text-align:center;
+            margin-top:40px;
+        }
+
+        .botao{
+            display:inline-block;
+            background:#304d9c;
+            color:white;
+
+            padding:18px 40px;
+
+            font-size:24px;
+            font-weight:bold;
+
+            border-radius:12px;
+            text-decoration:none;
+
+            transition:0.3s;
+        }
+
+        .botao:hover{
+            background:#223975;
+            transform:scale(1.05);
+        }
+
+        /* RESPONSIVO */
+
+        @media(max-width:900px){
+
+            .topo h1{
+                font-size:48px;
+            }
+
+            .informacoes{
+                grid-template-columns:1fr;
+            }
+
+            .evento{
+                flex-direction:column;
+                text-align:center;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- TOPO -->
+
+    <header class="topo">
+
+        <h1>Copa do Mundo 2026</h1>
+
+    </header>
+
+    <!-- CONTEÚDO -->
+
+    <div class="container">
+
+        <!-- SOBRE O EVENTO -->
+
+        <div class="card">
+
+            <h2 class="titulo-card">
+                Sobre o Evento
+            </h2>
+
+            <div class="evento">
+
+                <div class="texto-evento">
+
+                    <p>
+                        A Copa do Mundo FIFA 2026 será um dos maiores eventos esportivos do planeta,
+                        reunindo as melhores seleções do mundo em uma competição histórica.
+                        Pela primeira vez, o torneio será realizado em três países:
+                        Estados Unidos, Canadá e México.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        O campeonato promete jogos emocionantes, estádios lotados
+                        e uma experiência inesquecível para os fãs de futebol.
+                    </p>
+
+                </div>
+
+                <div class="imagem-taca">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/52/90/42/529042ca966134c755abf7774725826a.jpg"
+                        alt="Taça da Copa do Mundo"
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- INFORMAÇÕES -->
+
+        <div class="card">
+
+            <h2 class="titulo-card">
+                Informações do Torneio
+            </h2>
+
+            <div class="informacoes">
+
+                <div class="info-box">
+
+                    <h3>Datas</h3>
+
+                    <p>
+                        Início previsto:
+                        Junho de 2026
+                    </p>
+
+                    <p>
+                        Final prevista:
+                        Julho de 2026
+                    </p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h3>Países-Sede</h3>
+
+                    <ul>
+                        <li>Estados Unidos</li>
+                        <li>Canadá</li>
+                        <li>México</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- TABELA -->
+
+        <div class="card tabela">
+
+            <h2 class="titulo-card">
+                Tabela de Classificação
+            </h2>
+
+            <img
+                src="https://pbs.twimg.com/media/G6R_rB5WcAAn54w.jpg"
+                alt="Tabela da Copa"
+            >
+
+        </div>
+
+        <!-- BOTÃO -->
+
+        <div class="botao-area">
+
+            <a
+                class="botao"
+                href="https://copa-do-mundo2026-lilac.vercel.app/"
+                target="_blank"
+            >
+                Cadastrar Seleções
+                <img src="/teste.png" width="500">
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
